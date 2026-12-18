@@ -1,0 +1,1267 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>پروژه سیاه و سفید</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link
+      href="assets/bootstrap-5.2.3-dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+
+    <!-- فونت فارسی Vazirmatn -->
+    <link
+      rel="stylesheet"
+      href="https://lib.arvancloud.ir/vazir-font/33.003/Farsi-Digits-Non-Latin/fonts/ttf/Vazirmatn-FD-NL-Regular.ttf"
+    />
+
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://lib.arvancloud.ir/font-awesome/6.3.0/css/all.min.css"
+    />
+
+    <!-- Swiper JS CSS -->
+    <link
+      rel="stylesheet"
+      href="https://lib.arvancloud.ir/Swiper/9.0.5/swiper-bundle.min.css"
+    />
+    <link href="" rel="stylesheet" />
+    <!-- استایل شخصی -->
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <!-- <link rel="stylesheet" href="assets/css/header-footer.css" /> -->
+    <style></style>
+  </head>
+  <body>
+    <header>
+      <div class="d-flex align-items-center gap-2">
+        <div class="logo">
+          <!-- SVG مینیمال حیوان (روباه) -->
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M3 11l9-9 9 9-9 9-9-9z" />
+            <path d="M9 21h6" />
+          </svg>
+        </div>
+        <span class="site-name">رایو</span>
+      </div>
+      <div class="d-flex align-items-center gap-3">
+        <i class="bi bi-moon-fill theme-toggle fs-5"></i>
+        <button class="cart-btn d-flex align-items-center gap-2">
+          <i class="bi bi-cart3"></i>
+          <span>سبد خرید</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- Hamburger Button -->
+    <button class="hamburger" id="hamburgerBtn">
+      <i class="bi bi-list fs-4"></i>
+    </button>
+
+    <!-- Overlay Menu -->
+    <div class="overlay-menu" id="overlayMenu">
+      <a href="#">خانه</a>
+      <a href="#">محصولات</a>
+      <a href="#">درباره ما</a>
+      <a href="#">تماس با ما</a>
+    </div>
+    <main class="container">
+      <!-- بخش 1: هیرو -->
+      <section class="hero py-5">
+        <div class="container">
+          <div class="row align-items-center hero-grid">
+            <div
+              class="col-md-4 col-12 order-md-1 order-1 text-md-start text-center position-relative"
+            >
+              <h1 class="hero-h1-1 display-4 fw-bold mb-3">خلاقیت</h1>
+              <img class="hero-image1" src="assets/images/image.webp" alt="" />
+            </div>
+
+            <div
+              class="col-md-4 col-12 order-md-2 order-2 text-center mb-md-0 mb-3 hero-swiper-container"
+            >
+              <!-- اسلایدر حروف چپ و راست -->
+              <div class="letters-slider align-self-center">
+                <div class="swiper heroSwiper">
+                  <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                      <div class="letter-slide">نوآوری</div>
+                    </div>
+                    <div class="swiper-slide">
+                      <div class="letter-slide">توسعه</div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div
+              class="col-md-4 col-12 order-md-3 order-3 text-md-end text-center position-relative"
+            >
+              <h1 class="hero-h1-2 display-4 fw-bold mb-3">دیجیتال</h1>
+              <img class="hero-image2" alt="" src="assets/images/heart.webp" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش 2: متن تایپ‌رایتر (تغییر یافته به انیمیشن اسکرول) -->
+      <section class="typewriter-section py-5">
+        <div class="container">
+          <div class="row justify-content-center">
+            <div class="col-lg-10 col-12">
+              <p class="fs-3 text-center">
+                <span
+                  class="animate-text-scroll"
+                  data-text="   توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه    "
+                >
+                </span>
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش 3: گرید 3x4 -->
+      <section class="grid-section py-5">
+        <div class="container">
+          <div class="row g-4 grid-3x4">
+            <!-- 4 کارت نمونه -->
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+              <article class="card h-100">
+                <div class="card-img">
+                  <img
+                    src="assets/images/01.webp"
+                    class="img-fluid"
+                    alt="تصویر کارت"
+                  />
+                </div>
+                <div class="card-content">
+                  <span class="card-number">01</span>
+                  <h3 class="card-title">طراحی وب</h3>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+              <article class="card h-100">
+                <div class="card-img">
+                  <img
+                    src="assets/images/02.webp"
+                    class="img-fluid"
+                    alt="تصویر کارت"
+                  />
+                </div>
+                <div class="card-content">
+                  <span class="card-number">02</span>
+                  <h3 class="card-title">توسعه اپ</h3>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+              <article class="card h-100">
+                <div class="card-img">
+                  <img
+                    src="assets/images/03.webp"
+                    class="img-fluid"
+                    alt="تصویر کارت"
+                  />
+                </div>
+                <div class="card-content">
+                  <span class="card-number">03</span>
+                  <h3 class="card-title">سئو</h3>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+              <article class="card h-100">
+                <div class="card-img">
+                  <img
+                    src="assets/images/04.webp"
+                    class="img-fluid"
+                    alt="تصویر کارت"
+                  />
+                </div>
+                <div class="card-content">
+                  <span class="card-number">04</span>
+                  <h3 class="card-title">مارکتینگ</h3>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+              <article class="card h-100">
+                <div class="card-img">
+                  <img
+                    src="assets/images/05.webp"
+                    class="img-fluid"
+                    alt="تصویر کارت"
+                  />
+                </div>
+                <div class="card-content">
+                  <span class="card-number">01</span>
+                  <h3 class="card-title">طراحی وب</h3>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+              <article class="card h-100">
+                <div class="card-img">
+                  <img
+                    src="assets/images/07.webp"
+                    class="img-fluid"
+                    alt="تصویر کارت"
+                  />
+                </div>
+                <div class="card-content">
+                  <span class="card-number">02</span>
+                  <h3 class="card-title">توسعه اپ</h3>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+              <article class="card h-100">
+                <div class="card-img">
+                  <img
+                    src="assets/images/08.webp"
+                    class="img-fluid"
+                    alt="تصویر کارت"
+                  />
+                </div>
+                <div class="card-content">
+                  <span class="card-number">03</span>
+                  <h3 class="card-title">سئو</h3>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+              <article class="card h-100">
+                <div class="card-img">
+                  <img
+                    src="assets/images/09.webp"
+                    class="img-fluid"
+                    alt="تصویر کارت"
+                  />
+                </div>
+                <div class="card-content">
+                  <span class="card-number">04</span>
+                  <h3 class="card-title">مارکتینگ</h3>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+              <article class="card h-100">
+                <div class="card-img">
+                  <img
+                    src="assets/images/02.webp"
+                    class="img-fluid"
+                    alt="تصویر کارت"
+                  />
+                </div>
+                <div class="card-content">
+                  <span class="card-number">01</span>
+                  <h3 class="card-title">طراحی وب</h3>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+              <article class="card h-100">
+                <div class="card-img">
+                  <img
+                    src="assets/images/08.webp"
+                    class="img-fluid"
+                    alt="تصویر کارت"
+                  />
+                </div>
+                <div class="card-content">
+                  <span class="card-number">02</span>
+                  <h3 class="card-title">توسعه اپ</h3>
+                </div>
+              </article>
+            </div>
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+              <article class="card h-100">
+                <div class="card-img">
+                  <img
+                    src="assets/images/01.webp"
+                    class="img-fluid"
+                    alt="تصویر کارت"
+                  />
+                </div>
+                <div class="card-content">
+                  <span class="card-number">03</span>
+                  <h3 class="card-title">سئو</h3>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+              <article class="card h-100">
+                <div class="card-img">
+                  <img
+                    src="assets/images/05.webp"
+                    class="img-fluid"
+                    alt="تصویر کارت"
+                  />
+                </div>
+                <div class="card-content">
+                  <span class="card-number">04</span>
+                  <h3 class="card-title">مارکتینگ</h3>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش 4: اسلایدر حروف -->
+      <section class="letters-slider-section py-5">
+        <div class="container">
+          <div class="letters-slider-container">
+            <div class="swiper lettersSwiper1">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش 5: دو کارت کنار هم -->
+      <section class="two-cards-section py-5">
+        <div class="container">
+          <div class="row g-5">
+            <div class="col-lg-6 col-12">
+              <article class="card-variant">
+                <div class="card-variant-img">
+                  <img
+                    src="assets/images/egg.webp"
+                    class="img-fluid"
+                    alt="عکس بالا"
+                  />
+                </div>
+                <div class="card-variant-details">
+                  <h3 class="h4 mb-3">پروژه‌های موفق</h3>
+                  <div class="hashtags mb-3">
+                    <span class="hashtag">#طراحی</span>
+                    <span class="hashtag">#توسعه</span>
+                    <span class="hashtag">#نوآوری</span>
+                  </div>
+                  <p class="card-summary">
+                    نمونه‌هایی از پروژه‌های موفق و خلاقانه
+                  </p>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-lg-6 col-12">
+              <article class="card-variant">
+                <div class="card-variant-details">
+                  <h3 class="h4 mb-3">راهکارهای نوین</h3>
+                  <div class="hashtags mb-3">
+                    <span class="hashtag">#فناوری</span>
+                    <span class="hashtag">#دیجیتال</span>
+                    <span class="hashtag">#راهکار</span>
+                  </div>
+                  <p class="card-summary">
+                    راهکارهای نوین برای چالش‌های دیجیتال
+                  </p>
+                </div>
+                <div class="card-variant-img">
+                  <img
+                    src="assets/images/rayostudio.webp"
+                    class="img-fluid"
+                    alt="عکس پایین"
+                  />
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش 6: متن انیمیشن و عکس با دکمه‌ها -->
+      <section class="image-typewriter-section py-5">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6 col-12 mb-lg-0 mb-4">
+              <img
+                src="assets/images/d-mobile).webp"
+                class="img-fluid"
+                alt="تصویر بخش"
+              />
+            </div>
+            <div class="col-lg-6 col-12">
+              <p class="fs-4 mb-4">
+                <span
+                  class="animate-text-scroll"
+                  data-text=" توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه  توسعه "
+                ></span>
+              </p>
+              <div class="device-buttons row g-3">
+                <div class="col-6 col-md-3">
+                  <a href="#" class="device-btn text-decoration-none d-block">
+                    <div class="icon-circle mx-auto mb-2">
+                      <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <span class="d-block text-center">موبایل</span>
+                  </a>
+                </div>
+                <div class="col-6 col-md-3">
+                  <a href="#" class="device-btn text-decoration-none d-block">
+                    <div class="icon-circle mx-auto mb-2">
+                      <i class="fas fa-tablet-alt"></i>
+                    </div>
+                    <span class="d-block text-center">تبلت</span>
+                  </a>
+                </div>
+                <div class="col-6 col-md-3">
+                  <a href="#" class="device-btn text-decoration-none d-block">
+                    <div class="icon-circle mx-auto mb-2">
+                      <i class="fas fa-laptop"></i>
+                    </div>
+                    <span class="d-block text-center">لپ‌تاپ</span>
+                  </a>
+                </div>
+                <div class="col-6 col-md-3">
+                  <a href="#" class="device-btn text-decoration-none d-block">
+                    <div class="icon-circle mx-auto mb-2">
+                      <i class="fas fa-desktop"></i>
+                    </div>
+                    <span class="d-block text-center">دسکتاپ</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش 7: اسلایدر حروف دیگر -->
+      <section class="letters-slider-section py-5">
+        <div class="container">
+          <div class="letters-slider-container">
+            <div class="swiper lettersSwiper2">
+              <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    همکاری<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    مدل<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    کیفیت<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    اجرا<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    دیجیتال<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+                <div class="swiper-slide">
+                  <div class="single-letter">
+                    اختصاصی<svg
+                      version="1.1"
+                      xmlns="http://www.w3.org/2000/svg"
+                      viewBox="0 0 80 80"
+                      fill="currentColor"
+                    >
+                      <path
+                        fill="currentColor"
+                        d="M78.4,38.4c0,0-11.8,0-15.8,0c-1.6,0-4.8-0.2-7.1-0.8c-2.3-0.6-4.3-0.8-6.3-2.4c-2-1.2-3.5-3.2-4.7-4.8 c-1.2-1.6-1.6-3.6-2-5.5c-0.3-1.5-0.7-4.3-0.8-5.9c-0.2-4.3,0-17.4,0-17.4C41.8,0.8,41,0,40.2,0s-1.6,0.8-1.6,1.6c0,0,0,13.1,0,17.4 c0,1.6-0.6,4.3-0.8,5.9c-0.3,2-0.8,4-2,5.5c-1.2,2-2.8,3.6-4.7,4.8s-4,1.8-6.3,2.4c-1.9,0.5-4.7,0.6-6.7,0.8c-3.9,0.4-16.6,0-16.6,0 C0.8,38.4,0,39.2,0,40c0,0.8,0.8,1.6,1.6,1.6c0,0,12.2,0,16.6,0c1.6,0,4.8,0.3,6.7,0.8c2.3,0.6,4.3,0.8,6.3,2.4 c1.6,1.2,3.2,2.8,4.3,4.4c1.2,2,2.1,3.9,2.4,6.3c0.2,1.7,0.7,4.7,0.8,6.7c0.2,4,0,16.2,0,16.2c0,0.8,0.8,1.6,1.6,1.6 s1.6-0.8,1.6-1.6c0,0,0-12.3,0-16.2c0-1.6,0.5-5.1,0.8-6.7c0.5-2.3,0.8-4.4,2.4-6.3c1.2-1.6,2.8-3.2,4.3-4.4c2-1.2,3.9-2,6.3-2.4 c1.8-0.3,5.1-0.7,7.1-0.8c3.5-0.2,15.8,0,15.8,0c0.8,0,1.6-0.8,1.6-1.6C80,39.2,79.2,38.4,78.4,38.4C78.4,38.4,78.4,38.4,78.4,38.4z "
+                      ></path>
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش 8: کارت اسلایدر با افکت بلور -->
+      <section class="blur-card-slider py-5">
+        <div class="container">
+          <div class="swiper cardBlurSwiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="blur-card">
+                  <div class="blur-card-img">
+                    <img
+                      src="assets/images/contact.webp"
+                      class="img-fluid"
+                      alt="تصویر 1"
+                    />
+                  </div>
+                  <div class="blur-card-details">
+                    <h3 class="h4 mb-3">طراحی رابط کاربری</h3>
+                    <p class="mb-0">طراحی مدرن و کاربرپسند با اصول UX/UI</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="blur-card">
+                  <div class="blur-card-img">
+                    <img
+                      src="assets/images/creative.webp"
+                      class="img-fluid"
+                      alt="تصویر 2"
+                    />
+                  </div>
+                  <div class="blur-card-details">
+                    <h3 class="h4 mb-3">توسعه وب اپلیکیشن</h3>
+                    <p class="mb-0">توسعه اپلیکیشن با جدیدترین فریم‌ورک‌ها</p>
+                  </div>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="blur-card">
+                  <div class="blur-card-img">
+                    <img
+                      src="assets/images/mulcole.webp"
+                      class="img-fluid"
+                      alt="تصویر 3"
+                    />
+                  </div>
+                  <div class="blur-card-details">
+                    <h3 class="h4 mb-3">بهینه‌سازی سئو</h3>
+                    <p class="mb-0">ارتقاء رتبه سایت با تکنیک‌های سئو</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <!-- دکمه‌های ناوبری -->
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش 9: دو اسلایدر اتوماتیک با متن وسط -->
+      <section class="auto-sliders-section py-5">
+        <div class="container section-9-container">
+          <!-- اسلایدر بالایی -->
+          <div class="top-slider">
+            <div class="auto-slider-container">
+              <div class="swiper autoSwiper1">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img
+                      src="assets/images/01.webp"
+                      class="img-fluid"
+                      alt="نمونه کار 1"
+                    />
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                      src="assets/images/02.webp"
+                      class="img-fluid"
+                      alt="نمونه کار 2"
+                    />
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                      src="assets/images/03.webp"
+                      class="img-fluid"
+                      alt="نمونه کار 3"
+                    />
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                      src="assets/images/06.webp"
+                      class="img-fluid"
+                      alt="نمونه کار 4"
+                    />
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                      src="assets/images/05.webp"
+                      class="img-fluid"
+                      alt="نمونه کار 5"
+                    />
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                      src="assets/images/04.webp"
+                      class="img-fluid"
+                      alt="نمونه کار 6"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- متن وسط -->
+          <div class="middle-title">
+            <img class="wood-orb1" src="assets/images/wood).webp" alt="" />
+            <h1 class="display-5 fw-bold">نمونه‌کارها</h1>
+            <img class="wood-orb2" src="assets/images/image (2).webp" alt="" />
+          </div>
+
+          <!-- اسلایدر پایینی -->
+          <div class="bottom-slider">
+            <div class="auto-slider-container">
+              <div class="swiper autoSwiper2">
+                <div class="swiper-wrapper">
+                  <div class="swiper-slide">
+                    <img
+                      src="assets/images/01.webp"
+                      class="img-fluid"
+                      alt="نمونه کار 1"
+                    />
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                      src="assets/images/02.webp"
+                      class="img-fluid"
+                      alt="نمونه کار 2"
+                    />
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                      src="assets/images/03.webp"
+                      class="img-fluid"
+                      alt="نمونه کار 3"
+                    />
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                      src="assets/images/06.webp"
+                      class="img-fluid"
+                      alt="نمونه کار 4"
+                    />
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                      src="assets/images/05.webp"
+                      class="img-fluid"
+                      alt="نمونه کار 5"
+                    />
+                  </div>
+                  <div class="swiper-slide">
+                    <img
+                      src="assets/images/04.webp"
+                      class="img-fluid"
+                      alt="نمونه کار 6"
+                    />
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش 10: عکس و محتوا -->
+      <section class="final-content-section py-5">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-lg-6 col-12 mb-lg-0 mb-4">
+              <img
+                src="assets/images/d-mobile).webp"
+                class="img-fluid"
+                alt="تصویر نهایی"
+              />
+            </div>
+            <div class="col-lg-6 col-12">
+              <h2 class="h3 mb-4">با ما همراه شوید</h2>
+              <div class="button-group mb-4">
+                <button class="btn btn-dark me-2 mb-2">مشاهده خدمات</button>
+                <button class="btn btn-dark me-2 mb-2">تماس با ما</button>
+                <button class="btn btn-dark mb-2">درباره ما</button>
+              </div>
+              <p class="card-summary">مشاوره رایگان برای تحقق اهداف دیجیتال</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer-section pt-5 pb-4">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- ستون 1: لوگو و دکمه‌ها -->
+          <div class="col-lg-3 col-md-6">
+            <div class="logo-text mb-3">
+              <strong>Rayo</strong><br />
+              <small>Template</small>
+            </div>
+            <p class="small">
+              این یک قالب حرفه‌ای برای طراحی رابط کاربری است.<br />
+              با تمرکز بر تجربه کاربری، زیبایی و توسعه‌پذیری ساخته شده.<br />
+              مناسب برای پروژه‌های مدرن و واکنش‌گرا.
+            </p>
+            <div class="footer-btns d-flex flex-column gap-3 mt-3">
+              <button
+                class="d-flex flex-row justify-content-center gap-2 btn btn-outline-dark text-center"
+              >
+                <span>سبد خرید</span>
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+              <button
+                class="d-flex flex-row justify-content-center gap-2 cart-btn btn btn-outline-dark text-center"
+              >
+                <span>مشاهده دمو</span>
+                <i class="fas fa-play"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- ستون‌های لینک -->
+          <div class="col-lg-2 col-md-6">
+            <h6 class="fw-bold mb-3">محصولات</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#">قالب فروشگاهی</a></li>
+              <li><a href="#">قالب شرکتی</a></li>
+              <li><a href="#">قالب شخصی</a></li>
+              <li><a href="#">قالب خبری</a></li>
+              <li><a href="#">قالب آموزشی</a></li>
+              <li><a href="#">قالب پزشکی</a></li>
+              <li><a href="#">قالب رزومه</a></li>
+              <li><a href="#">قالب بلاگ</a></li>
+              <li><a href="#">قالب خدماتی</a></li>
+              <li><a href="#">قالب چندمنظوره</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="fw-bold mb-3">راهنما</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#">مستندات</a></li>
+              <li><a href="#">سوالات متداول</a></li>
+              <li><a href="#">پشتیبانی</a></li>
+              <li><a href="#">آموزش نصب</a></li>
+              <li><a href="#">نکات طراحی</a></li>
+              <li><a href="#">وبلاگ</a></li>
+              <li><a href="#">ویدیوها</a></li>
+              <li><a href="#">تغییرات نسخه</a></li>
+              <li><a href="#">قوانین</a></li>
+              <li><a href="#">امنیت</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="fw-bold mb-3">درباره ما</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#">تماس با ما</a></li>
+              <li><a href="#">درباره تیم</a></li>
+              <li><a href="#">همکاری</a></li>
+              <li><a href="#">فرصت‌های شغلی</a></li>
+              <li><a href="#">حریم خصوصی</a></li>
+              <li><a href="#">قوانین استفاده</a></li>
+              <li><a href="#">نقشه سایت</a></li>
+              <li><a href="#">پشتیبانی مالی</a></li>
+              <li><a href="#">گزارش باگ</a></li>
+              <li><a href="#">بازخورد</a></li>
+            </ul>
+          </div>
+
+          <!-- ستون شبکه‌های اجتماعی -->
+          <div class="col-lg-3 col-md-6">
+            <h6 class="fw-bold mb-3">ما را دنبال کنید</h6>
+            <ul class="list-unstyled small">
+              <li><i class="fab fa-instagram me-2"></i>@mixdesign.ir</li>
+              <li><i class="fab fa-telegram me-2"></i>@mixdesign_team</li>
+              <li><i class="fab fa-twitter me-2"></i>@mixdesign</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- متن بزرگ پایین فوتر -->
+        <div class="text-center mt-5">
+          <h1 class="display-4 fw-bold animate__animated animate__fadeInUp">
+            MixDesign
+          </h1>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="assets/bootstrap-5.2.3-dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Swiper JS -->
+    <script src="https://lib.arvancloud.ir/Swiper/9.0.5/swiper-bundle.min.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>

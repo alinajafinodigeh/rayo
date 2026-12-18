@@ -1,0 +1,88 @@
+body {
+  font-family: "Vazir", sans-serif;
+  background-color: #fff;
+  color: #000;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark-mode body,
+body.dark-mode {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+main {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+main.bg-black {
+  background-color: #000 !important;
+  color: #fff !important;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: bold;
+}
+
+.text-muted {
+  color: #6c757d !important;
+}
+
+img.grayscale {
+  filter: grayscale(100%);
+  transition: filter 0.3s ease;
+}
+
+img.grayscale:hover {
+  filter: grayscale(0%);
+}
+
+.timeline {
+  border-top: 1px solid #ccc;
+  padding-top: 2rem;
+  position: relative;
+}
+
+.timeline > div {
+  position: relative;
+  padding: 1rem;
+  flex: 1;
+}
+
+.timeline > div::before {
+  content: "";
+  position: absolute;
+  top: -1.1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 12px;
+  background-color: #000;
+  border-radius: 50%;
+}
+
+.dark-mode .timeline > div::before {
+  background-color: #fff;
+}
+
+.swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0.6;
+  transition: opacity 0.3s ease;
+}
+
+.swiper-slide:hover {
+  opacity: 1;
+}
+
+.swiper-slide img {
+  max-width: 100px;
+  filter: grayscale(100%);
+}

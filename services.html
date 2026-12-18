@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Rayo Header</title>
+    <!-- Bootstrap 5 RTL -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <!-- Animate.css -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+    />
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="assets/css/services.css" />
+  </head>
+  <body>
+    <!-- هامبورگر منو -->
+    <div class="hamburger-btn" id="menuToggle" aria-label="باز کردن منو">
+      <i class="fas fa-bars" aria-hidden="true"></i>
+    </div>
+
+    <!-- منوی همبرگری -->
+    <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+      <div class="menu-content position-relative">
+        <button class="menu-close" id="menuClose" aria-label="بستن منو">
+          <i class="fas fa-times"></i>
+        </button>
+        <h4>منوی سایت</h4>
+        <ul class="menu-list">
+          <li><a href="#home">صفحه اصلی</a></li>
+          <li><a href="#services">خدمات</a></li>
+          <li><a href="#portfolio">نمونه کارها</a></li>
+          <li><a href="#contact">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- تصویر شناور -->
+    <img src="" class="floating-image" id="floatingImage" alt="پیش‌نمایش" />
+
+    <div class="container header-wrap">
+      <header class="d-flex justify-content-between align-items-center">
+        <!-- سمت چپ -->
+        <div class="d-flex align-items-center">
+          <svg
+            width="44"
+            height="44"
+            viewBox="0 0 40 40"
+            fill="none"
+            class="me-2"
+            aria-hidden="true"
+          >
+            <circle
+              cx="20"
+              cy="20"
+              r="18"
+              stroke="currentColor"
+              stroke-width="1.6"
+              fill="#9aa4b2"
+            />
+          </svg>
+          <div class="logo-text">
+            <strong>Rayo</strong><br />
+            <small>Template</small>
+          </div>
+        </div>
+
+        <!-- سمت راست -->
+        <div class="d-flex align-items-center gap-3">
+          <!-- Theme toggle -->
+          <button class="theme-toggle" id="themeToggle" aria-label="تغییر تم">
+            <i class="fas fa-moon" id="themeIcon" aria-hidden="true"></i>
+          </button>
+
+          <!-- Cart button -->
+          <button class="cart-btn" id="cartBtn" aria-label="سبد خرید">
+            <span>سبد خرید</span>
+            <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+          </button>
+        </div>
+      </header>
+    </div>
+
+    <!-- محتوای اصلی -->
+    <main class="main-content">
+      <!-- بخش هیرو -->
+      <section class="hero-section container" id="home">
+        <div class="row align-items-center">
+          <div class="col-lg-8">
+            <h1 class="hero-title">خدمات حرفه‌ای برای رشد کسب‌وکار شما</h1>
+            <p class="hero-description">
+              ما با تیمی متخصص و با تجربه، راهکارهای نوآورانه ارائه می‌دهیم که
+              به رشد و توسعه کسب‌وکار شما کمک می‌کنند. از طراحی تا توسعه و
+              بازاریابی، در کنار شما هستیم.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- کارت‌های خدمات -->
+      <section class="container py-5" id="services">
+        <h2
+          class="text-center mb-5"
+          style="font-size: 2.5rem; font-weight: 700"
+        >
+          خدمات اصلی ما
+        </h2>
+
+        <div class="row">
+          <div class="col-lg-6">
+            <div class="service-card">
+              <div class="service-number">۰۱</div>
+              <h3 class="service-title">طراحی و توسعه</h3>
+              <p class="service-description">
+                طراحی رابط کاربری مدرن و توسعه نرم‌افزارهای وب و موبایل با
+                استفاده از آخرین تکنولوژی‌ها. ما محصولاتی کاربرپسند و با کیفیت
+                خلق می‌کنیم.
+              </p>
+              <button class="cart-btn">
+                شروع پروژه جدید <i class="fas fa-arrow-up-left"></i>
+              </button>
+            </div>
+          </div>
+
+          <div class="col-lg-6">
+            <div class="service-card">
+              <div class="service-number">۰۲</div>
+              <h3 class="service-title">برندینگ و مارکتینگ</h3>
+              <p class="service-description">
+                ایجاد هویت برند قوی و استراتژی‌های بازاریابی مؤثر برای جذب
+                مشتریان بیشتر. ما برند شما را در بازار متمایز می‌کنیم.
+              </p>
+              <button class="cart-btn">
+                شروع پروژه جدید <i class="fas fa-arrow-up-left"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- لیست خدمات -->
+      <section class="services-list-section" id="servicesList">
+        <div class="container">
+          <h2
+            class="text-center mb-5"
+            style="font-size: 2.5rem; font-weight: 700"
+          >
+            تمام خدمات ما
+          </h2>
+
+          <div
+            class="service-item"
+            data-image="https://images.unsplash.com/photo-1561070791-2526d30994b5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+          >
+            <div class="row align-items-center">
+              <div class="col-lg-1">
+                <div class="service-item-number">۰۱</div>
+              </div>
+              <div class="col-lg-3">
+                <h3 class="service-item-title">طراحی</h3>
+              </div>
+              <div class="col-lg-8">
+                <div class="row">
+                  <div class="col-md-6">
+                    <p>
+                      طراحی رابط کاربری و تجربه کاربری مدرن برای وب‌سایت و
+                      اپلیکیشن موبایل.
+                    </p>
+                  </div>
+                  <div class="col-md-6">
+                    <ul class="list-unstyled">
+                      <li>
+                        <i class="fas fa-check-circle text-success me-2"></i>
+                        طراحی UI/UX
+                      </li>
+                      <li>
+                        <i class="fas fa-check-circle text-success me-2"></i>
+                        طراحی گرافیک
+                      </li>
+                      <li>
+                        <i class="fas fa-check-circle text-success me-2"></i>
+                        طراحی هویت بصری
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="service-item"
+            data-image="https://images.unsplash.com/photo-1555066931-4365d14bab8c?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+          >
+            <div class="row align-items-center">
+              <div class="col-lg-1">
+                <div class="service-item-number">۰۲</div>
+              </div>
+              <div class="col-lg-3">
+                <h3 class="service-item-title">توسعه</h3>
+              </div>
+              <div class="col-lg-8">
+                <div class="row">
+                  <div class="col-md-6">
+                    <p>
+                      توسعه نرم‌افزارهای وب و موبایل با استفاده از آخرین
+                      فریمورک‌ها و تکنولوژی‌ها.
+                    </p>
+                  </div>
+                  <div class="col-md-6">
+                    <ul class="list-unstyled">
+                      <li>
+                        <i class="fas fa-check-circle text-success me-2"></i>
+                        توسعه Frontend
+                      </li>
+                      <li>
+                        <i class="fas fa-check-circle text-success me-2"></i>
+                        توسعه Backend
+                      </li>
+                      <li>
+                        <i class="fas fa-check-circle text-success me-2"></i>
+                        توسعه اپلیکیشن موبایل
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش ویدئو -->
+      <section class="video-section" id="videoSection">
+        <div class="video-container">
+          <video autoplay muted loop playsinline>
+            <source
+              src="assets/videos/1920x1080_video-07.webm"
+              type="video/mp4"
+            />
+          </video>
+        </div>
+
+        <div class="circle-container">
+          <div class="circle-text" id="circleText">
+            <!-- متن دایره‌ای با JavaScript پر می‌شود -->
+          </div>
+          <div class="circle-center">
+            <img src="assets/images/image (1).webp" alt="آیکون خدمات" />
+          </div>
+        </div>
+      </section>
+
+      <!-- کارت‌های پروژه -->
+      <section class="container py-5" id="portfolio">
+        <h2
+          class="text-center mb-5"
+          style="font-size: 2.5rem; font-weight: 700"
+        >
+          نمونه کارهای ما
+        </h2>
+
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="project-card">
+              <div class="project-image position-relative">
+                <img
+                  src="https://images.unsplash.com/photo-1558655146-364adaf1fcc9?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                  alt="پروژه طراحی"
+                />
+                <div class="hashtags">
+                  <span class="hashtag">#طراحی</span>
+                  <span class="hashtag">#UI/UX</span>
+                </div>
+              </div>
+              <div class="p-3">
+                <p>
+                  طراحی رابط کاربری مدرن برای یک استارتاپ فین‌تک با تمرکز بر
+                  سادگی و کارایی.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="project-card">
+              <div class="project-image position-relative">
+                <img
+                  src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                  alt="پروژه برندینگ"
+                />
+                <div class="hashtags">
+                  <span class="hashtag">#برندینگ</span>
+                  <span class="hashtag">#لوگو</span>
+                </div>
+              </div>
+              <div class="p-3">
+                <p>
+                  طراحی هویت بصری کامل برای یک برند آرایشی با تمرکز بر طبیعی
+                  بودن و کیفیت.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-md-4">
+            <div class="project-card">
+              <div class="project-image position-relative">
+                <img
+                  src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80"
+                  alt="پروژه مارکتینگ"
+                />
+                <div class="hashtags">
+                  <span class="hashtag">#مارکتینگ</span>
+                  <span class="hashtag">#کمپین</span>
+                </div>
+              </div>
+              <div class="p-3">
+                <p>
+                  اجرای کمپین جامع بازاریابی دیجیتال برای یک رستوران زنجیره‌ای.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش متن پویا -->
+      <section class="dynamic-text-section">
+        <div class="dynamic-image">
+          <img
+            src="https://images.unsplash.com/photo-1559136555-9303baea8ebd?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80"
+            alt="تصویر پویا"
+          />
+          <div class="dynamic-text-overlay">
+            <div class="dynamic-text-container">
+              <h1 class="dynamic-text" id="dynamicText">
+                کیفیت خدمات ما باعث تمایز ما در بازار رقابتی امروز شده است.
+              </h1>
+              <p class="dynamic-subtext" id="dynamicSubtext">
+                ما برترین خدمات را با بالاترین استانداردها ارائه می‌دهیم
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- بخش پارالکس -->
+      <section class="parallax-section">
+        <div class="parallax-image">
+          <img
+            src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80"
+            alt="تصویر پارالکس"
+          />
+        </div>
+        <div class="parallax-text">
+          <h2>آینده را با ما بسازید</h2>
+        </div>
+      </section>
+    </main>
+
+    <!-- فوتر -->
+    <footer class="footer-section pt-5 pb-4" id="contact">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- ستون 1: لوگو و دکمه‌ها -->
+          <div class="col-lg-3 col-md-6">
+            <div class="logo-text mb-3">
+              <strong>Rayo</strong><br />
+              <small>Template</small>
+            </div>
+            <p class="text-muted1 small">
+              این یک قالب حرفه‌ای برای طراحی رابط کاربری است.<br />
+              با تمرکز بر تجربه کاربری، زیبایی و توسعه‌پذیری ساخته شده.<br />
+              مناسب برای پروژه‌های مدرن و واکنش‌گرا.
+            </p>
+            <div class="d-flex flex-column gap-3 mt-3">
+              <button class="cart-btn w-100 text-center">
+                <span>سبد خرید</span>
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+              <button class="cart-btn w-100 text-center">
+                <span>مشاهده دمو</span>
+                <i class="fas fa-play"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- ستون‌های لینک -->
+          <div class="col-lg-2 col-md-6">
+            <h6 class="fw-bold mb-3">محصولات</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#">قالب فروشگاهی</a></li>
+              <li><a href="#">قالب شرکتی</a></li>
+              <li><a href="#">قالب شخصی</a></li>
+              <li><a href="#">قالب خبری</a></li>
+              <li><a href="#">قالب آموزشی</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="fw-bold mb-3">راهنما</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#">مستندات</a></li>
+              <li><a href="#">سوالات متداول</a></li>
+              <li><a href="#">پشتیبانی</a></li>
+              <li><a href="#">آموزش نصب</a></li>
+              <li><a href="#">نکات طراحی</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="fw-bold mb-3">درباره ما</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#">تماس با ما</a></li>
+              <li><a href="#">درباره تیم</a></li>
+              <li><a href="#">همکاری</a></li>
+              <li><a href="#">فرصت‌های شغلی</a></li>
+              <li><a href="#">حریم خصوصی</a></li>
+            </ul>
+          </div>
+
+          <!-- ستون شبکه‌های اجتماعی -->
+          <div class="col-lg-3 col-md-6">
+            <h6 class="fw-bold mb-3">ما را دنبال کنید</h6>
+            <ul class="list-unstyled small">
+              <li><i class="fab fa-instagram me-2"></i>@mixdesign.ir</li>
+              <li><i class="fab fa-telegram me-2"></i>@mixdesign_team</li>
+              <li><i class="fab fa-twitter me-2"></i>@mixdesign</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- متن بزرگ پایین فوتر -->
+        <div class="text-center mt-5">
+          <h1 class="display-4 fw-bold animate__animated animate__fadeInUp">
+            MixDesign
+          </h1>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/services.js"></script>
+  </body>
+</html>

@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>about</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"
+      rel="stylesheet"
+    />
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+    <!-- Swiper -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css"
+    />
+    <script src="https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="assets/css/header-footer.css" />
+    <link rel="stylesheet" href="assets/css/about.css" />
+    <style>
+      body {
+        margin: 0;
+        padding-top: 160px;
+        background-color: var(--bs-body-bg);
+        transition: background-color 0.3s ease;
+      }
+
+      header {
+        position: fixed;
+        padding-top: 3rem;
+        top: 0rem;
+        right: 0;
+        left: 4rem;
+        height: 100px;
+        background-color: var(--bs-body-bg);
+        z-index: 1050;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0 2rem;
+        transition: background-color 0.3s ease;
+      }
+
+      .logo svg {
+        width: 40px;
+        height: 40px;
+      }
+
+      .site-name {
+        font-weight: bold;
+        font-size: 1.5rem;
+        margin-right: 0.5rem;
+      }
+
+      .theme-toggle {
+        cursor: pointer;
+      }
+
+      .cart-btn {
+        border: 1px solid #ccc;
+        padding: 1rem 2rem;
+        border-radius: 2rem;
+        background-color: transparent;
+        transition: all 0.3s ease;
+      }
+
+      .cart-btn:hover {
+        background-color: #f8f9fa;
+      }
+
+      .hamburger {
+        position: fixed;
+        top: 1.2rem;
+        left: 1rem;
+        z-index: 1100;
+        width: 56px;
+        height: 56px;
+        border-radius: 50%;
+        background-color: #fff;
+        border: none;
+        box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .overlay-menu {
+        position: fixed;
+        top: 0;
+        right: 0;
+        width: 100%;
+        height: 100vh;
+        background: rgba(255, 255, 255, 0.95);
+        z-index: 1090;
+        display: none;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .overlay-menu.active {
+        display: flex;
+        animation: fadeInDown 0.5s ease;
+      }
+
+      .overlay-menu a {
+        font-size: 1.5rem;
+        margin: 1rem 0;
+        color: #333;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+
+      .overlay-menu a:hover {
+        color: #0d6efd;
+      }
+
+      @keyframes fadeInDown {
+        from {
+          opacity: 0;
+          transform: translateY(-30px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      .dark-mode {
+        --bs-body-bg: #121212;
+        --bs-body-color: #f1f1f1;
+        background-color: #121212 !important;
+        color: #f1f1f1 !important;
+      }
+
+      .dark-mode .overlay-menu {
+        background: rgba(18, 18, 18, 0.95);
+      }
+
+      .dark-mode .overlay-menu a {
+        color: #f1f1f1;
+      }
+
+      .dark-mode .overlay-menu a:hover {
+        color: #0dcaf0;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+       <!-- هامبورگر منو -->
+    <div class="hamburger-btn" id="menuToggle" aria-label="باز کردن منو">
+      <i class="fas fa-bars" aria-hidden="true"></i>
+    </div>
+
+    <!-- منوی همبرگری -->
+    <div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+      <div class="menu-content position-relative">
+        <button class="menu-close" id="menuClose" aria-label="بستن منو">
+          <i class="fas fa-times"></i>
+        </button>
+        <h4>منوی سایت</h4>
+        <ul class="menu-list">
+          <li><a href="#home">صفحه اصلی</a></li>
+          <li><a href="#services">خدمات</a></li>
+          <li><a href="#portfolio">نمونه کارها</a></li>
+          <li><a href="#contact">تماس با ما</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- تصویر شناور -->
+    <img src="" class="floating-image" id="floatingImage" alt="پیش‌نمایش" />
+
+    <div class="container header-wrap">
+      <header class="d-flex justify-content-between align-items-center">
+        <!-- سمت چپ -->
+        <div class="d-flex align-items-center">
+          <svg
+            width="44"
+            height="44"
+            viewBox="0 0 40 40"
+            fill="none"
+            class="me-2"
+            aria-hidden="true"
+          >
+            <circle
+              cx="20"
+              cy="20"
+              r="18"
+              stroke="currentColor"
+              stroke-width="1.6"
+              fill="#9aa4b2"
+            />
+          </svg>
+          <div class="logo-text">
+            <strong>Rayo</strong><br />
+            <small>Template</small>
+          </div>
+        </div>
+
+        <!-- سمت راست -->
+        <div class="d-flex align-items-center gap-3">
+          <!-- Theme toggle -->
+          <button class="theme-toggle" id="themeToggle" aria-label="تغییر تم">
+            <i class="fas fa-moon" id="themeIcon" aria-hidden="true"></i>
+          </button>
+
+          <!-- Cart button -->
+          <button class="cart-btn" id="cartBtn" aria-label="سبد خرید">
+            <span>سبد خرید</span>
+            <i class="fas fa-shopping-cart" aria-hidden="true"></i>
+          </button>
+        </div>
+      </header>
+    </div>
+
+    <main
+      class="container py-5"
+      style="direction: rtl; font-family: Vazir, sans-serif"
+    >
+      <!-- Hero Section -->
+      <section class="text-center mb-5" data-aos="fade-up">
+        <h1 class="display-4 fw-bold">ما خلاقیت را طراحی می‌کنیم</h1>
+        <p class="lead text-muted">
+          در رایو، طراحی فقط زیبایی نیست؛ تجربه‌ای است که کاربر را درگیر می‌کند.
+        </p>
+      </section>
+
+      <!-- فلسفه شرکت -->
+      <section class="mb-5" data-aos="fade-up">
+        <h2 class="fw-bold mb-4">فلسفه ما</h2>
+        <div class="row text-center">
+          <div class="col-md-4 mb-4">
+            <i class="bi bi-lightbulb fs-1 mb-2"></i>
+            <h5 class="fw-semibold">نوآوری</h5>
+            <p class="text-muted">
+              ما همیشه به دنبال راه‌حل‌های تازه و متفاوت هستیم.
+            </p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <i class="bi bi-box fs-1 mb-2"></i>
+            <h5 class="fw-semibold">سادگی</h5>
+            <p class="text-muted">
+              سادگی در طراحی، پیچیدگی را پنهان می‌کند و تجربه را بهبود می‌بخشد.
+            </p>
+          </div>
+          <div class="col-md-4 mb-4">
+            <i class="bi bi-people fs-1 mb-2"></i>
+            <h5 class="fw-semibold">انسان‌محوری</h5>
+            <p class="text-muted">
+              ما برای انسان‌ها طراحی می‌کنیم، نه برای ماشین‌ها.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- تیم ما -->
+      <section class="mb-5" data-aos="fade-up">
+        <h2 class="fw-bold mb-4 text-center">تیم رایو</h2>
+        <div class="row g-4">
+          <div class="col-6 col-md-3 text-center">
+            <img
+              src="https://via.placeholder.com/200x200?text=عضو+۱"
+              class="img-fluid rounded-circle grayscale"
+              alt="عضو تیم"
+            />
+            <h6 class="mt-2">سارا احمدی</h6>
+            <small class="text-muted">طراح UI</small>
+          </div>
+          <div class="col-6 col-md-3 text-center">
+            <img
+              src="https://via.placeholder.com/200x200?text=عضو+۲"
+              class="img-fluid rounded-circle grayscale"
+              alt="عضو تیم"
+            />
+            <h6 class="mt-2">علی رضایی</h6>
+            <small class="text-muted">توسعه‌دهنده فرانت‌اند</small>
+          </div>
+          <div class="col-6 col-md-3 text-center">
+            <img
+              src="https://via.placeholder.com/200x200?text=عضو+۳"
+              class="img-fluid rounded-circle grayscale"
+              alt="عضو تیم"
+            />
+            <h6 class="mt-2">نگار موسوی</h6>
+            <small class="text-muted">مدیر پروژه</small>
+          </div>
+          <div class="col-6 col-md-3 text-center">
+            <img
+              src="https://via.placeholder.com/200x200?text=عضو+۴"
+              class="img-fluid rounded-circle grayscale"
+              alt="عضو تیم"
+            />
+            <h6 class="mt-2">محمد کریمی</h6>
+            <small class="text-muted">تحلیلگر تجربه کاربر</small>
+          </div>
+        </div>
+      </section>
+
+      <!-- جوایز -->
+      <section class="mb-5" data-aos="fade-up">
+        <h2 class="fw-bold mb-4 text-center">افتخارات ما</h2>
+        <div
+          class="timeline d-flex flex-column flex-md-row justify-content-between text-center"
+        >
+          <div>
+            <h6 class="fw-bold">2021</h6>
+            <p class="text-muted small">برنده جایزه طراحی مینیمال</p>
+          </div>
+          <div>
+            <h6 class="fw-bold">2022</h6>
+            <p class="text-muted small">بهترین تجربه کاربری در ایران</p>
+          </div>
+          <div>
+            <h6 class="fw-bold">2023</h6>
+            <p class="text-muted small">جایزه نوآوری دیجیتال</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- برندها -->
+      <section class="mb-5" data-aos="fade-up">
+        <h2 class="fw-bold mb-4 text-center">
+          برندهایی که به ما اعتماد کرده‌اند
+        </h2>
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <img
+                src="https://via.placeholder.com/120x60?text=Logo+1"
+                alt="لوگو 1"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="https://via.placeholder.com/120x60?text=Logo+2"
+                alt="لوگو 2"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="https://via.placeholder.com/120x60?text=Logo+3"
+                alt="لوگو 3"
+              />
+            </div>
+            <div class="swiper-slide">
+              <img
+                src="https://via.placeholder.com/120x60?text=Logo+4"
+                alt="لوگو 4"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer-section pt-5 pb-4">
+      <div class="container">
+        <div class="row gy-4">
+          <!-- ستون 1: لوگو و دکمه‌ها -->
+          <div class="col-lg-3 col-md-6">
+            <div class="logo-text mb-3">
+              <strong>Rayo</strong><br />
+              <small>Template</small>
+            </div>
+            <p class="text-muted small">
+              این یک قالب حرفه‌ای برای طراحی رابط کاربری است.<br />
+              با تمرکز بر تجربه کاربری، زیبایی و توسعه‌پذیری ساخته شده.<br />
+              مناسب برای پروژه‌های مدرن و واکنش‌گرا.
+            </p>
+            <div class="d-flex flex-column gap-3 mt-3">
+              <button class="cart-btn btn btn-outline-dark">
+                <span>سبد خرید</span>
+                <i class="fas fa-shopping-cart"></i>
+              </button>
+              <button class="cart-btn btn btn-outline-dark">
+                <span>مشاهده دمو</span>
+                <i class="fas fa-play"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- ستون‌های لینک -->
+          <div class="col-lg-2 col-md-6">
+            <h6 class="fw-bold mb-3">محصولات</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#">قالب فروشگاهی</a></li>
+              <li><a href="#">قالب شرکتی</a></li>
+              <li><a href="#">قالب شخصی</a></li>
+              <li><a href="#">قالب خبری</a></li>
+              <li><a href="#">قالب آموزشی</a></li>
+              <li><a href="#">قالب پزشکی</a></li>
+              <li><a href="#">قالب رزومه</a></li>
+              <li><a href="#">قالب بلاگ</a></li>
+              <li><a href="#">قالب خدماتی</a></li>
+              <li><a href="#">قالب چندمنظوره</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="fw-bold mb-3">راهنما</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#">مستندات</a></li>
+              <li><a href="#">سوالات متداول</a></li>
+              <li><a href="#">پشتیبانی</a></li>
+              <li><a href="#">آموزش نصب</a></li>
+              <li><a href="#">نکات طراحی</a></li>
+              <li><a href="#">وبلاگ</a></li>
+              <li><a href="#">ویدیوها</a></li>
+              <li><a href="#">تغییرات نسخه</a></li>
+              <li><a href="#">قوانین</a></li>
+              <li><a href="#">امنیت</a></li>
+            </ul>
+          </div>
+
+          <div class="col-lg-2 col-md-6">
+            <h6 class="fw-bold mb-3">درباره ما</h6>
+            <ul class="list-unstyled small">
+              <li><a href="#">تماس با ما</a></li>
+              <li><a href="#">درباره تیم</a></li>
+              <li><a href="#">همکاری</a></li>
+              <li><a href="#">فرصت‌های شغلی</a></li>
+              <li><a href="#">حریم خصوصی</a></li>
+              <li><a href="#">قوانین استفاده</a></li>
+              <li><a href="#">نقشه سایت</a></li>
+              <li><a href="#">پشتیبانی مالی</a></li>
+              <li><a href="#">گزارش باگ</a></li>
+              <li><a href="#">بازخورد</a></li>
+            </ul>
+          </div>
+
+          <!-- ستون شبکه‌های اجتماعی -->
+          <div class="col-lg-3 col-md-6">
+            <h6 class="fw-bold mb-3">ما را دنبال کنید</h6>
+            <ul class="list-unstyled small">
+              <li><i class="fab fa-instagram me-2"></i>@mixdesign.ir</li>
+              <li><i class="fab fa-telegram me-2"></i>@mixdesign_team</li>
+              <li><i class="fab fa-twitter me-2"></i>@mixdesign</li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- متن بزرگ پایین فوتر -->
+        <div class="text-center mt-5">
+          <h1 class="display-4 fw-bold animate__animated animate__fadeInUp">
+            MixDesign
+          </h1>
+        </div>
+      </div>
+    </footer>
+    <script src="assets/js/about.js"></script>
+    <script>
+      // عناصر
+      const menuToggle = document.getElementById("menuToggle");
+      const menuOverlay = document.getElementById("menuOverlay");
+      const menuClose = document.getElementById("menuClose");
+      const themeToggle = document.getElementById("theme-toggle");
+      const themeIcon = document.getElementById("themeIcon");
+
+      // منو باز/بسته
+      function openMenu() {
+        menuOverlay.classList.add("active");
+        menuOverlay.setAttribute("aria-hidden", "false");
+        // جلوگیری از اسکرول پس‌زمینه
+        document.documentElement.style.overflow = "hidden";
+        document.body.style.overflow = "hidden";
+      }
+      function closeMenu() {
+        menuOverlay.classList.remove("active");
+        menuOverlay.setAttribute("aria-hidden", "true");
+        document.documentElement.style.overflow = "";
+        document.body.style.overflow = "";
+      }
+
+      menuToggle.addEventListener("click", openMenu);
+      menuClose.addEventListener("click", closeMenu);
+      menuOverlay.addEventListener("click", (e) => {
+        if (e.target === menuOverlay) closeMenu();
+      });
+
+      // تغییر تم و سوییچ آیکون
+      themeToggle.addEventListener("click", () => {
+        document.body.classList.toggle("dark-theme");
+        const isDark = document.body.classList.contains("dark-theme");
+        themeIcon.classList.toggle("fa-moon", !isDark);
+        themeIcon.classList.toggle("fa-sun", isDark);
+      });
+
+      // دسترسی: کلید Esc برای بستن منو
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && menuOverlay.classList.contains("active"))
+          closeMenu();
+      });
+    </script>
+  </body>
+</html>
